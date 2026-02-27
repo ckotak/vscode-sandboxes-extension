@@ -1,0 +1,203 @@
+:root {
+  --bg-0: #0a1522;
+  --bg-1: #12263c;
+  --ink: #ebf2ff;
+  --muted: #9bb2ca;
+  --accent: #2abf88;
+  --danger: #dc4b42;
+  --border: rgba(184, 206, 232, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  background: radial-gradient(1200px 500px at -10% -10%, #1f4269 0%, transparent 65%),
+    linear-gradient(155deg, var(--bg-0), var(--bg-1));
+}
+
+.app {
+  padding: 20px;
+  display: grid;
+  gap: 14px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.header p {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+
+.banner {
+  min-height: 34px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 8px 10px;
+  color: var(--muted);
+  background: rgba(9, 19, 31, 0.45);
+}
+
+.banner.busy {
+  color: var(--ink);
+  border-color: rgba(42, 191, 136, 0.6);
+}
+
+.banner.error {
+  color: #ffd8d4;
+  border-color: rgba(220, 75, 66, 0.8);
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filters,
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+input,
+select,
+button {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: rgba(7, 15, 25, 0.66);
+  color: var(--ink);
+  padding: 7px 9px;
+}
+
+input,
+select {
+  min-width: 140px;
+}
+
+button {
+  cursor: pointer;
+}
+
+button.primary {
+  background: linear-gradient(135deg, #1d8f68, var(--accent));
+  border-color: rgba(80, 235, 173, 0.8);
+  color: #082114;
+  font-weight: 600;
+}
+
+button.secondary {
+  font-size: 0.78rem;
+  padding: 4px 6px;
+}
+
+button[disabled] {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.tableWrap {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: auto;
+  background: rgba(7, 13, 24, 0.58);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 980px;
+}
+
+th,
+td {
+  padding: 9px 10px;
+  text-align: left;
+  border-bottom: 1px solid rgba(184, 206, 232, 0.14);
+  font-size: 0.86rem;
+}
+
+th {
+  color: #bcd0e5;
+  font-size: 0.79rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+tr:hover td {
+  background: rgba(36, 63, 95, 0.22);
+}
+
+.statusTag {
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 0.73rem;
+  display: inline-block;
+}
+
+.statusTag.started {
+  background: rgba(42, 191, 136, 0.2);
+  color: #80f0c5;
+}
+
+.statusTag.stopped {
+  background: rgba(255, 196, 84, 0.15);
+  color: #ffd58c;
+}
+
+.statusTag.failed {
+  background: rgba(220, 75, 66, 0.2);
+  color: #ffb2ab;
+}
+
+.actionsCell {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.rowNote {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+dialog {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  color: var(--ink);
+  background: linear-gradient(180deg, #0e2136, #0b1624);
+  width: min(420px, 90vw);
+}
+
+#createForm {
+  display: grid;
+  gap: 12px;
+}
+
+#createForm h2 {
+  margin: 0;
+}
+
+#createForm label {
+  display: grid;
+  gap: 5px;
+  font-size: 0.86rem;
+}
+
+menu {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}

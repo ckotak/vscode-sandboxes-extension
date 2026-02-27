@@ -1,0 +1,126 @@
+{
+  "name": "vscode-b2c-sandboxes",
+  "displayName": "B2C Sandboxes",
+  "description": "Internal VS Code extension for B2C ODS lifecycle management",
+  "version": "0.0.1",
+  "publisher": "internal",
+  "engines": {
+    "vscode": "^1.95.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:b2cSandboxes.openDashboard",
+    "onView:b2cSandboxes.dashboardView",
+    "onCommand:b2cSandboxes.configureConnection",
+    "onCommand:b2cSandboxes.refresh",
+    "onCommand:b2cSandboxes.start",
+    "onCommand:b2cSandboxes.stop",
+    "onCommand:b2cSandboxes.restart",
+    "onCommand:b2cSandboxes.create"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "b2cSandboxes",
+          "title": "B2C Sandboxes",
+          "icon": "$(dashboard)"
+        }
+      ]
+    },
+    "views": {
+      "b2cSandboxes": [
+        {
+          "id": "b2cSandboxes.dashboardView",
+          "name": "Dashboard",
+          "type": "webview"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "b2cSandboxes.openDashboard",
+        "title": "B2C Sandboxes: Open Dashboard"
+      },
+      {
+        "command": "b2cSandboxes.configureConnection",
+        "title": "B2C Sandboxes: Configure Connection"
+      },
+      {
+        "command": "b2cSandboxes.refresh",
+        "title": "B2C Sandboxes: Refresh"
+      },
+      {
+        "command": "b2cSandboxes.start",
+        "title": "B2C Sandboxes: Start Sandbox"
+      },
+      {
+        "command": "b2cSandboxes.stop",
+        "title": "B2C Sandboxes: Stop Sandbox"
+      },
+      {
+        "command": "b2cSandboxes.restart",
+        "title": "B2C Sandboxes: Restart Sandbox"
+      },
+      {
+        "command": "b2cSandboxes.create",
+        "title": "B2C Sandboxes: Create Sandbox"
+      }
+    ],
+    "configuration": {
+      "title": "B2C Sandboxes",
+      "properties": {
+        "b2cSandboxes.pollIntervalSeconds": {
+          "type": "number",
+          "default": 10,
+          "minimum": 1,
+          "description": "Polling interval in seconds for lifecycle wait operations."
+        },
+        "b2cSandboxes.operationTimeoutSeconds": {
+          "type": "number",
+          "default": 600,
+          "minimum": 10,
+          "description": "Timeout in seconds for lifecycle wait operations."
+        },
+        "b2cSandboxes.sandboxApiHost": {
+          "type": "string",
+          "default": "admin.dx.commercecloud.salesforce.com",
+          "description": "ODS API hostname."
+        },
+        "b2cSandboxes.accountManagerHost": {
+          "type": "string",
+          "default": "account.demandware.com",
+          "description": "Account Manager OAuth host."
+        },
+        "b2cSandboxes.defaultRealm": {
+          "type": "string",
+          "default": "",
+          "description": "Default realm used to prefill create flow."
+        },
+        "b2cSandboxes.useCliFallback": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically fallback to b2c CLI when SDK path fails for technical reasons."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test": "vitest run",
+    "check": "npm run compile && npm run test"
+  },
+  "dependencies": {
+    "@salesforce/b2c-tooling-sdk": "^0.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/vscode": "^1.95.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.8"
+  }
+}
