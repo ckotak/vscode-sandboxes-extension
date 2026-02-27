@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "skills": {
+    "b2c-business-manager-extensions": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "b5225aa07c8a3d14dd68204e93e173eab8fe8d966d1d60f3ec22e069d3e93084"
+    },
+    "b2c-cip": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "c17a1b010a7656c4b67ada8b3b63a517f58ee35cbd28a7de8b952efdaaa9222a"
+    },
+    "b2c-code": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "2907f7bf8a458350b7c1418a75ffd75d47112712f5f1ed15c0b5e3ab24bc7c73"
+    },
+    "b2c-config": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "bf7abda7c2910ecdb7af30eb1a57630a18a8e10e5591d72863cafcb57e0e9da6"
+    },
+    "b2c-content": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "3a55330925df7b9b983d7323e49c80b87af49cf67d906436681246d4cd1537bc"
+    },
+    "b2c-controllers": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "436c5042e01a9bace564a54699d00d6daaf0191ca36cc1287455ca5ba43c10ae"
+    },
+    "b2c-custom-api-development": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "f1552f6c895873b789c4ae171fac8b10cdcc273a9ad4eac6899ae7252d17d45e"
+    },
+    "b2c-custom-caches": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "20ae26a380c82b023302e4ea5baa8f8bbfbbc34e71f0190daf55d28b83b749bb"
+    },
+    "b2c-custom-job-steps": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "379dd5c58db95984eccb44bd065491720de7169807419308b9113301e720e275"
+    },
+    "b2c-custom-objects": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "038d4ef078c9fa12d330702234dfa7bc970f1b0050058cc66499411f4594098e"
+    },
+    "b2c-docs": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "9de042d4051fc92ded67482b114c4aa4b771b7669de326098f9c2b34f38c2591"
+    },
+    "b2c-ecdn": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "d777cdc6df0bbdf28ae30e2d8616b23a927b7aa51f911585853f3b9d11c6708e"
+    },
+    "b2c-forms": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "c47cd9f1a99d50ce4a0ceaacc4ea13f04db06993c7f60e8dc03d61c216363b74"
+    },
+    "b2c-hooks": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "119847f3e4170fcc587f996186fb6933ec767cbb2494084945cb353cd674ea08"
+    },
+    "b2c-isml": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "f58d236f8659560c8ce062ec111fb8de40cd5b34ff6bc44ecede0395a65b85eb"
+    },
+    "b2c-job": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "c4ab598e727b06dbd44060c20969db0b1f84ef21483feae7ca761f0a87f7112b"
+    },
+    "b2c-localization": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "3a70df932bd9d73afd8d42b3a533dc09ac92b32a7848ab5dfe27ad1162514812"
+    },
+    "b2c-logging": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "9a1d6ff2b33d1929d39eca68265aecd0ff8af24617a65ebe31a13b981b3974ca"
+    },
+    "b2c-logs": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "4a33b8721116db8f0c10aa627b45dff7ca61c04ad302d51e467a2a8c445fc217"
+    },
+    "b2c-metadata": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "7f3a55e5a89410230c775aa3b13c0c3e54a739eec410f6d9cd9ec15a128fd95e"
+    },
+    "b2c-mrt": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "665fd41cf3d1e62260290e03a47bf37d6d3aac28e2a1152a543c8f460802ff73"
+    },
+    "b2c-ordering": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "121f7c775ef485427a38deca0391958dde9e3788afd42019aa758cc15a1ae495"
+    },
+    "b2c-page-designer": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "be5ba81444f7f7a4839387de48ec1b90b61360e7b19735f659085c2bf8c57591"
+    },
+    "b2c-querying-data": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "1fc6d5b85e8a2751d3422447beb8777ffb128d9786c4b4300729d1d625e77acd"
+    },
+    "b2c-sandbox": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "b73ad815513138bb6b48c195575c58db9d32b63277267089741291c881006101"
+    },
+    "b2c-scaffold": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "3ec30104caa85f1cb291dfb7f93445da5a0bbc7e20ab0ba8634f12c96e15b367"
+    },
+    "b2c-scapi-admin": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "ab9a0e8a05ea164c7f94a4660115441a8268f1e008f6d8e941911291b2ca10c8"
+    },
+    "b2c-scapi-custom": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "4c6d7e3995e3f1f98ef7ea2f6e7fb853ace415feb9ddd34584ce732f140a5d87"
+    },
+    "b2c-scapi-schemas": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "a51e32f6c4a42c7ddb33183217894569ef1da76e2fa249404dd23e5a579079fd"
+    },
+    "b2c-scapi-shopper": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "f94f65fe0803dbdf1572b205be523f021779547b52fe7733646788a213a6894f"
+    },
+    "b2c-site-import-export": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "ed6414c618163bab4aec350eb8cdcd4baf95891b85e7c3b838bc957aa7dd7256"
+    },
+    "b2c-sites": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "ce344b23f8f2b158f2f5f4d524a2f84dd47835dcae18826ac094b1fbe36af86b"
+    },
+    "b2c-slas": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "210c3717a4abc1e932143c27ab1866bd38c0a692202d3b5853ece74b560625f8"
+    },
+    "b2c-slas-auth-patterns": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "92a1ee68a445166add26888a7be5dbb66446737d57af1f3f167b338f16227b2b"
+    },
+    "b2c-webdav": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "ca95b530714d04de8c19f81fc03fd5735df3eb10779272efc6a5f4aaa93478d8"
+    },
+    "b2c-webservices": {
+      "source": "SalesforceCommerceCloud/b2c-developer-tooling",
+      "sourceType": "github",
+      "computedHash": "8bde34474b55c1782e1bb3c357334da1fc6ffc13b247b7a9009c356d52c85eeb"
+    }
+  }
+}
